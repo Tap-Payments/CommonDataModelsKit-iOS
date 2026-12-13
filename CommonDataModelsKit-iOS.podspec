@@ -16,7 +16,7 @@ Pod::Spec.new do |spec|
   #
 
   spec.name         = "CommonDataModelsKit-iOS"
-  spec.version      = "1.0.145"
+  spec.version      = "1.0.151"
   spec.summary      = "Common data models and enums between different kits"
 
   # This description is used to generate tags and improve search results.
@@ -63,7 +63,7 @@ Pod::Spec.new do |spec|
   #
 
   # spec.platform     = :ios
-  spec.platform     = :ios, "11.0"
+  spec.platform     = :ios, "15.0"
   spec.swift_versions = '4.2'
   #  When using multiple platforms
   # spec.ios.deployment_target = "5.0"

@@ -4,7 +4,7 @@ import PackageDescription
 let package = Package(
     name: "CommonDataModelsKit-iOS",
     platforms: [
-        .iOS(.v11)
+        .iOS(.v15)
     ],
     products: [
         .library(
